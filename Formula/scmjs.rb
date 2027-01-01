@@ -3,24 +3,24 @@
 class Scmjs < Formula
   desc "StarCraft: Brood War maps, replays and bots from the command line"
   homepage "https://docs.scmjs.dev/cli/"
-  version "0.22.0"
+  version "0.23.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/scm-js/scm-js/releases/download/v0.22.0/scmjs-cli-macos-arm64.tar.gz"
-      sha256 "1d892531e5095c10f01dec5f4240edb08ecd6010f7236939aa2f9481dbb4e5c7"
+      url "https://github.com/scm-js/scm-js/releases/download/v0.23.0/scmjs-cli-macos-arm64.tar.gz"
+      sha256 "21b58f67a7fc5da764479fc166c1eee5cbdfedf694d4c3e8afef669f30185178"
     end
     on_intel do
-      url "https://github.com/scm-js/scm-js/releases/download/v0.22.0/scmjs-cli-macos-x64.tar.gz"
-      sha256 "182dc2c223848c2fd8dd6f9ce26fcc3de05bb55ff1901ac349dd7e06186acde6"
+      url "https://github.com/scm-js/scm-js/releases/download/v0.23.0/scmjs-cli-macos-x64.tar.gz"
+      sha256 "040320d3078513e5d822aa7c23540f13b0b14623de0d344bf9d9f52f931d039d"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/scm-js/scm-js/releases/download/v0.22.0/scmjs-cli-linux-x64.tar.gz"
-      sha256 "e5348f94884344957860a5093ed9039ddd394223d6965c5c71e1610560946fd5"
+      url "https://github.com/scm-js/scm-js/releases/download/v0.23.0/scmjs-cli-linux-x64.tar.gz"
+      sha256 "459fd8b37be88f327dccc42e1bcc3812fa42af7535937d5d90c25646f8503aa1"
     end
   end
 
