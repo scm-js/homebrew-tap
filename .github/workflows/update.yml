@@ -78,7 +78,7 @@ jobs:
           sparse-checkout: |
             packaging
             scripts/release-recipes.mjs
-            scripts/lib/recipes.mjs
+            scripts/lib
           sparse-checkout-cone-mode: false
 
       - name: Fill the formula
